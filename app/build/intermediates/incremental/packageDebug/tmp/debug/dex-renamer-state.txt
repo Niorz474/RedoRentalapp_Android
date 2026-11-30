@@ -1,0 +1,7 @@
+#Tue Nov 10 21:37:27 PST 2026
+base.0=A\:\\R2DoAndroid_Java_Favorites_Bookings\\R2DoAndroid\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=A\:\\R2DoAndroid_Java_Favorites_Bookings\\R2DoAndroid\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\9\\classes.dex
+path.0=0/classes.dex
+path.1=9/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
